@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bingo Hearts Shaker – Personal Collection</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+
+<!-- Floating hearts -->
+<div class="hearts-bg" aria-hidden="true" id="heartsBg"></div>
+
+<div class="page">
+
+  <!-- Brand -->
+  <div class="brand">
+    <img src="personal-collection-removebg-preview.png" alt="Personal Collection">
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stat-chip" id="remainingChip">🎱 Remaining: 72 / 72</div>
+    <div class="stat-chip" id="calledChip">✅ Called: 0</div>
+    <div class="stat-chip" id="allDrawnChip" style="display: none;">🎉 All balls drawn!</div>
+     <!-- Buttons -->
+  <div class="btn-row">
+    <button class="btn btn-draw" id="drawBtn" onclick="drawBall()">
+      ♥ Draw Ball
+    </button>
+    <button class="btn btn-reset" id="resetBtn" onclick="resetGame()">
+      ↺ New Game
+    </button>
+  </div>
+  
+  <!-- Zoom Controls -->
+  <div class="zoom-controls">
+    <button class="btn-zoom" onclick="zoomOut()">−</button>
+    <span class="zoom-level" id="zoomLevel">100%</span>
+    <button class="btn-zoom" onclick="zoomIn()">+</button>
+    <button class="btn-zoom" onclick="resetZoom()">↺</button>
+  </div>
+  </div>
+
+  <!-- Current Ball -->
+  <div class="ball-stage" id="ballStage">
+    <div class="ball-empty">
+      <div class="heart">♥</div>
+      <div>Press Draw!</div>
+    </div>
+  </div>
+
+  <!-- HEART2HEART Board -->
+  <div class="board-wrap">
+    <div class="board-header" id="boardHeader"></div>
+    <div class="board-grid" id="boardGrid"></div>
+  </div>
+
+  <!-- Recent calls -->
+  <div class="recent-label" id="recentLabel" style="display: none;">Recent Calls</div>
+  <div class="recent-row" id="recentRow"></div>
+
+</div><!-- /page -->
+
+<!-- Footer -->
+<div class="footer">
+  Developed By: <br>
+  <a href="https://www.facebook.com/ronalia21/" target="_blank">
+    <svg class="fb-icon" viewBox="0 0 24 24" fill="#1877F2">
+      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+    </svg> Rheen Aryula
+  </a>
+</div>
+
+<script src="script.min.js"></script>
+</body>
+</html>
